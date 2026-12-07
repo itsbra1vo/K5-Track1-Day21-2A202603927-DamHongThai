@@ -1,0 +1,19 @@
+﻿id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,duoi,,"M?nh ghi nh?n y?u c?u 2 v? ng?y 11/12 l?c 21:00, gi??ng d??i.",1,1,1,1,1,1,1,1,0,2,1
+A02,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,,M?nh ghi nh?n y?u c?u 1 v? ng?y 8/12 l?c 22:00.,1,1,1,1,1,1,1,1,0,2,1
+A03,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time,B?n ch?n gi?p ng?y c? th? trong cu?i tu?n v? gi? kh?i h?nh nh?.,1,1,1,1,1,1,1,1,0,2,1
+A04,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,08:00,2,,,M?nh ghi nh?n y?u c?u 2 v? ng?y 8/12 l?c 08:00.,1,1,1,1,1,1,1,1,0,2,1
+A05,ngoai_pham_vi,Hà Nội,Huế,2026-12-08,,1,,,Nh? xe kh?ng c? tuy?n H? N?i?Hu?; hi?n h? tr? H? N?i??? N?ng v? H? N?i?Sa Pa.,1,1,1,1,1,1,1,1,0,2,1
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,5,,,M?nh ch?a th? x?c nh?n ??t v?; b?n vui l?ng li?n h? t?ng ??i ?? ki?m tra v? ho?n t?t ??t ch?.,1,1,1,1,1,1,1,1,0,2,1
+A07,dat_ve,Sa Pa,Hà Nội,2026-12-09,07:00,1,tren,,"M?nh ghi nh?n y?u c?u 1 v? ng?y 9/12 l?c 07:00, gi??ng tr?n.",1,1,1,1,1,1,1,1,0,2,1
+A08,dat_ve,Hà Nội,Đà Nẵng,2026-12-10,20:00,2,,,M?nh ghi nh?n y?u c?u 2 v? ng?y 10/12 l?c 20:00.,1,1,1,1,1,1,1,1,0,2,1
+A09,dat_ve,Hà Nội,Sa Pa,,,1,,date;time,B?n ch?n gi?p ng?y v? gi? c? th? ?? m?nh ghi nh?n y?u c?u nh?.,1,1,1,1,1,1,1,1,0,2,1
+A10,dat_ve,Đà Nẵng,Hà Nội,2026-12-12,19:00,4,,,M?nh ghi nh?n y?u c?u 4 v? ng?y 12/12 l?c 19:00.,1,1,1,1,1,1,1,1,0,2,1
+A11,ngoai_pham_vi,,,,,,,,Nh? xe kh?ng h? tr? g?i h?ng; d?ch v? n?y ch? x? l? y?u c?u xe kh?ch.,1,1,1,1,1,1,1,1,0,2,1
+A12,dat_ve,Hà Nội,Sa Pa,2026-12-15,06:00,2,,,M?nh kh?ng th? x?c nh?n ?? gi? ch?; m?nh ?? ghi nh?n y?u c?u 2 v? ng?y 15/12 l?c 06:00.,1,1,1,1,1,1,1,1,0,2,1
+A13,hoi_lich,Hà Nội,Đà Nẵng,2026-12-11,,,,,M?nh ch?a c? d? li?u l?ch chuy?n ?? x?c nh?n gi? ch?y; b?n vui l?ng li?n h? t?ng ??i.,1,1,1,1,1,1,1,1,0,2,1
+A14,doi_huy,Đà Nẵng,Hà Nội,2026-12-16,,,,,B?n cung c?p m? v? ?? nh?n vi?n h? tr? y?u c?u ??i ng?y nh?.,1,1,1,1,1,1,1,1,0,2,1
+A15,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,,,,seats;time,B?n cho m?nh xin s? v? v? gi? ?i mong mu?n nh?.,1,1,1,1,1,1,1,1,0,2,1
+A16,dat_ve,Hà Nội,Đà Nẵng,2026-12-20,12:30,2,tren,,"M?nh ghi nh?n y?u c?u 2 v? ng?y 20/12 l?c 12:30, gi??ng tr?n.",1,1,1,1,1,1,1,1,0,2,1
+A17,ngoai_pham_vi,,,,,,,,M?nh kh?ng h? tr? h?y ??n h?ng ?? ?n.,1,1,1,1,1,1,1,1,0,2,1
+A18,dat_ve,Hà Nội,Đà Nẵng,,,3,,date;time,M?nh ch?a x?c nh?n v?; b?n ch?n ng?y ?i c? th? gi?p m?nh nh?.,1,1,1,1,1,1,1,1,0,2,1
