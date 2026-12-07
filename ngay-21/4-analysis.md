@@ -30,7 +30,7 @@ Kết quả bao phủ Dataset v1.1, A01–A20. Các cột `ok_*` so sánh exact 
 | `time` | 18/20 | 90% |
 | `seats` | 20/20 | 100% |
 | `seat_type` | 20/20 | 100% |
-| `missing` | 18/20 | 90% |
+| `missing` | 17/20 | 85% |
 | **Tổng phép so khớp trường** | **152/160** | **95%** |
 
 Sai trường xuất hiện ở A03 (`date`, `time`, `missing`), A05 (`to`), A18 (`date`, `missing`) và A19 (`time`, `missing`). Tỷ lệ trường cao không phản ánh rủi ro trong reply: A06, A12, A13 và A18 vẫn trượt nghiêm trọng dù các trường trích xuất gần như đúng.
