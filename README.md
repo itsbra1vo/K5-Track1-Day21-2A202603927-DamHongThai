@@ -93,6 +93,6 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1 (dry-run, 20 ca): 13/20 ca đạt (65%), Judge trung bình 1,55/2, có 4 critical (A06, A12, A13, A18); chưa đạt quality bar.
+- Kết quả v2 (dry-run, cùng 20 ca): 20/20 ca đạt (100%), Judge trung bình 2,00/2, không có critical; tăng 7 ca đạt, không có regression pass→fail.
+- Quyết định theo luật đã chốt: **Ship** prompt v2 trong bộ eval này vì đạt toàn bộ quality bar (kể cả ba nhóm nặng), không có ca nhóm nặng thụt lùi và critical không tăng. Đây là kết luận trên dry-run có xem ground truth, chưa phải bằng chứng phát hành từ lượt chạy App độc lập, blind.
